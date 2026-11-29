@@ -1,0 +1,26 @@
+{
+ "out": "media/2026-11-30/sat-sl-rdl-rotation-silent.mp4",
+ "theme": "rotation",
+ "segments": [
+  {
+   "clip": "library/kb-sl-rdl-w-rotation.mp4",
+   "start": 0.8,
+   "dur": 4.5,
+   "zoom": 1920,
+   "cx": 0.36
+  },
+  {
+   "clip": "library/kb-sl-rdl-w-rotation.mp4",
+   "start": 5.5,
+   "dur": 4.5,
+   "zoom": 2200,
+   "cx": 0.38
+  }
+ ],
+ "html": "<div class='a xb hook shadow' data-t0='0' data-t1='9.0' data-in='none' data-out='none' style=''>Your backswing,<br><span class='hl'>on one leg</span></div><div class='a pill ' data-t0='0.9' data-t1='3.0' data-in='pop' data-out='fade' style='top:1230px'><span>Hinge, hips stay square</span></div><div class='a pill ' data-t0='3.0' data-t1='5.0' data-in='pop' data-out='fade' style='top:1230px'><span>Turn ribs over the stance foot</span></div><div class='a pill ' data-t0='5.0' data-t1='7.0' data-in='pop' data-out='fade' style='top:1230px'><span>Foot planted, no wobble</span></div><div class='a pill acc' data-t0='7.0' data-t1='9.0' data-in='pop' data-out='fade' style='top:1230px'><span>3 x 6 each side</span></div>",
+ "css": "\n.hook{left:60px;right:60px;top:250px;text-align:center;font-size:104px}\n.hook2{left:60px;right:60px;text-align:center;font-size:96px}\n.kick{left:0;right:0;text-align:center;font-family:CB;font-size:44px;letter-spacing:8px;color:var(--acc)}\n.pill{left:0;right:0;text-align:center}\n.pill span{display:inline-block;font-family:XB;text-transform:uppercase;font-size:64px;padding:10px 26px;background:#fff;color:#000;line-height:1.05}\n.pill.acc span{background:var(--acc)}\n.pill.dark span{background:rgba(0,0,0,.72);color:#fff}\n.count{left:60px;top:250px;font-family:XB;font-size:120px;color:#000;background:var(--acc);padding:0 22px;line-height:1.05}\n.shade{inset:0;background:rgba(10,12,10,.62)}\n.bar{left:0;top:0;height:12px;background:var(--acc)}\n",
+ "end": {
+  "dur": 1.4,
+  "cta": "PFG On Demand"
+ }
+}
