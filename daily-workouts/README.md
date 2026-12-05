@@ -1,12 +1,16 @@
-# PFG Daily Workout calendar (published copy)
+# PFG Daily Workout data (published copy)
 
-`workouts.json` here is what the Daily Workout page on physioforegolf.com reads.
-The page loads it from:
+The Daily Workout page on physioforegolf.com reads these files:
 
-- https://raw.githubusercontent.com/PhysioForeGolf/pfg-autoposter/main/daily-workouts/workouts.json
-- backup: GitHub API contents endpoint for the same file
+| File | What |
+|---|---|
+| `months/YYYY-MM.json` | Calendar, one file per month (what the page normally loads) |
+| `workouts.json` | Full calendar (backup if a month file is missing) |
+| `coaching.json` | Purpose / Feel / Avoid per exercise, from the master exercise library |
 
-**Do not edit or move this file by hand.** The source of truth is
-`data/workouts.json` in the private `pfg-platform-` repo; publish with
-`python3 tools/publish_workouts.py` there, then commit + push this repo.
-Nothing in this folder triggers the social auto-poster.
+Served from raw.githubusercontent.com, with the GitHub API as backup.
+
+**Do not edit, rename, or move these by hand.** The source of truth is the private
+`pfg-platform-` repo; publish with `python3 tools/publish_workouts.py` there, then commit + push.
+`check/check_site_data.py` runs daily (`.github/workflows/daily-workout-check.yml`) and fails
+loudly if today's workout or the next 30 days are missing. Nothing here triggers the auto-poster.

@@ -1,0 +1,19 @@
+name: Daily Workout page check
+
+# Checks every morning that physioforegolf.com/daily-workout-generator has data.
+# A failed run shows a red X and GitHub emails the account owner.
+
+on:
+  schedule:
+    - cron: "37 10 * * *"   # daily ~5:37am Eastern
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python daily-workouts/check/check_site_data.py
