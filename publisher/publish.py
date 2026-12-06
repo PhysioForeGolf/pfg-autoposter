@@ -164,6 +164,14 @@ def is_video(path):
     return path.lower().endswith((".mp4", ".mov"))
 
 
+def poster_for(path):
+    """Sharp still saved beside a carousel video slide (x.mp4 -> x-poster.jpg), or None."""
+    if path.startswith(("http://", "https://")):
+        return None
+    poster = path.rsplit(".", 1)[0] + "-poster.jpg"
+    return poster if (ROOT / "media" / poster).exists() else None
+
+
 def publish_instagram(post):
     caption = build_caption(post)
     if post["type"] == "image":
@@ -198,8 +206,11 @@ def publish_facebook(post):
     if post["type"] == "reel":
         return graph("POST", f"{FB_PAGE_ID}/videos", file_url=media_url(post["media"]),
                      description=caption)["id"]
-    # carousel -> multi-photo post (FB doesn't take mixed video carousels via API)
-    images = [m for m in post["media"] if not is_video(m)]
+    # carousel -> multi-photo post (FB doesn't take mixed video carousels via API).
+    # Video slides use their poster: "facebook_media" if the post lists it, else <slide>-poster.jpg
+    # next to the video (made by tools/carousel_video.py), else the slide is skipped.
+    images = post.get("facebook_media") or [poster_for(m) if is_video(m) else m for m in post["media"]]
+    images = [m for m in images if m]
     if not images:
         raise PostError("Facebook multi-photo post needs at least one image")
     photo_ids = [graph("POST", f"{FB_PAGE_ID}/photos", url=media_url(m),

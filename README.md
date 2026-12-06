@@ -109,6 +109,7 @@ Jim's feedback: the feed looked like one template with new content spliced in. K
 **Rotate every week, never the same format two posts in a row:**
 - Reels: (a) clean clip: full-screen footage, one short line of text, no title block, no end card, loops; (b) step-label Reel (`post_reel.py --layout big`); (c) motion graphic (animated text/diagram, like the Nov 21 lifting-myth sample); (d) wrong vs right split screen; (e) POV / text-on-clip; (f) 3-clip montage. Use the logo end card on at most half the Reels.
 - Hooks: rotate question / bold claim / number / POV / short story. Lengths: mix 6–8 s loops with 15–30 s teaching Reels.
+- **Workout / routine carousels (from Jim, Dec 2026): exercise slides are short video loops, not stills.** Render each move with `tools/carousel_video.py` (3-5 s loop of one clean rep, 1080x1350 MP4, same text layout as the photo slides; example: `media/2026-11-30/specs/build_winter_video.py`). Cover slide stays a JPG. Instagram gets the videos; Facebook gets the sharp `-poster.jpg` the tool saves beside each video. Any still you do use: pick the clearest frame with `carousel_video.py sharpest`, never a mid-swing frame (motion blur).
 - Carousels and the tip image: rotate photo-led, text-only "note" style, checklist, before/after. Not the same cover layout as the week before.
 - Timely angles when they fit (holidays, winter/indoor training, majors on TV).
 - No recordings from Jim/Ben yet (planned later). No AI-generated people.
