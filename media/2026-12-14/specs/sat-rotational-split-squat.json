@@ -1,0 +1,19 @@
+{
+ "out": "media/2026-12-14/sat-rotational-split-squat-silent.mp4",
+ "theme": "rotation",
+ "segments": [
+  {
+   "clip": "library/kb-rotational-goblet-split-squat.mp4",
+   "start": 2.2,
+   "dur": 8.6,
+   "zoom": 2000,
+   "cx": 0.5
+  }
+ ],
+ "html": "<div class='a xb hook shadow' data-t0='0' data-t1='8.6' data-in='none' data-out='none' style=''>Strong legs.<br><span class='hl'>Controlled turn.</span></div>",
+ "css": "\n.hook{left:60px;right:60px;top:250px;text-align:center;font-size:104px}\n.pill{left:0;right:0;text-align:center}\n.pill span{display:inline-block;font-family:XB;text-transform:uppercase;font-size:64px;padding:10px 26px;background:#fff;color:#000;line-height:1.05}\n.pill.acc span{background:var(--acc)}\n.pill.dark span{background:rgba(0,0,0,.72);color:#fff}\n.count{left:60px;top:250px;font-family:XB;font-size:120px;color:#000;background:var(--acc);padding:0 22px;line-height:1.05}\n.rep{right:70px;top:1000px;width:220px;height:220px;border-radius:50%;background:var(--acc);color:#000;font-family:XB;\n     font-size:150px;line-height:220px;text-align:center}\n.repl{right:70px;top:1235px;width:220px;text-align:center;font-family:CB;font-size:38px;letter-spacing:4px}\n.word{left:0;right:0;text-align:center;font-family:XB;font-size:200px;line-height:1;text-transform:uppercase}\n",
+ "end": {
+  "dur": 1.4,
+  "cta": "PFG On Demand"
+ }
+}

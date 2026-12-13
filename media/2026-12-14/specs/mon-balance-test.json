@@ -1,0 +1,29 @@
+{
+ "out": "media/2026-12-14/mon-balance-test-silent.mp4",
+ "theme": "mobility",
+ "segments": [
+  {
+   "clip": "library/bw-sl-windmill.mp4",
+   "start": 1.6,
+   "dur": 4.0,
+   "zoom": 1920,
+   "cx": 0.5
+  },
+  {
+   "clip": "library/bw-sl-windmill.mp4",
+   "start": 5.6,
+   "dur": 4.0,
+   "zoom": 2080,
+   "cx": 0.52
+  },
+  {
+   "clip": "library/bw-sl-windmill.mp4",
+   "start": 9.6,
+   "dur": 4.4,
+   "zoom": 1920,
+   "cx": 0.5
+  }
+ ],
+ "html": "<div class='a xb hook shadow' data-t0='0' data-t1='12.4' data-in='none' data-out='none' style='font-size:96px'>Can you do 5<br><span class='hl'>without touching down?</span></div><div class='a repl shadow' data-t0='1.4' data-t1='12.4' data-in='fade' data-out='none' style=''>REPS</div><div class='a rep' data-t0='1.4' data-t1='3.9' data-in='pop' data-out='fade' style=''>1</div><div class='a rep' data-t0='3.9' data-t1='6.9' data-in='pop' data-out='fade' style=''>2</div><div class='a rep' data-t0='6.9' data-t1='9.4' data-in='pop' data-out='fade' style=''>3</div><div class='a rep' data-t0='9.4' data-t1='11.9' data-in='pop' data-out='fade' style=''>4</div><div class='a rep' data-t0='11.9' data-t1='12.4' data-in='pop' data-out='none' style=''>5</div><div class='a pill ' data-t0='0.3' data-t1='3.6' data-in='none' data-out='fade' style='top:1440px'><span>Stand on one leg</span></div><div class='a pill ' data-t0='3.6' data-t1='6.6' data-in='pop' data-out='fade' style='top:1440px'><span>Hinge, touch the floor</span></div><div class='a pill ' data-t0='6.6' data-t1='9.4' data-in='pop' data-out='fade' style='top:1440px'><span>Turn, reach to the ceiling</span></div><div class='a pill acc' data-t0='9.4' data-t1='12.4' data-in='pop' data-out='fade' style='top:1440px'><span>Shakier leg: L or R?</span></div>",
+ "css": "\n.hook{left:60px;right:60px;top:250px;text-align:center;font-size:104px}\n.pill{left:0;right:0;text-align:center}\n.pill span{display:inline-block;font-family:XB;text-transform:uppercase;font-size:64px;padding:10px 26px;background:#fff;color:#000;line-height:1.05}\n.pill.acc span{background:var(--acc)}\n.pill.dark span{background:rgba(0,0,0,.72);color:#fff}\n.count{left:60px;top:250px;font-family:XB;font-size:120px;color:#000;background:var(--acc);padding:0 22px;line-height:1.05}\n.rep{right:70px;top:1000px;width:220px;height:220px;border-radius:50%;background:var(--acc);color:#000;font-family:XB;\n     font-size:150px;line-height:220px;text-align:center}\n.repl{right:70px;top:1235px;width:220px;text-align:center;font-family:CB;font-size:38px;letter-spacing:4px}\n.word{left:0;right:0;text-align:center;font-family:XB;font-size:200px;line-height:1;text-transform:uppercase}\n"
+}
