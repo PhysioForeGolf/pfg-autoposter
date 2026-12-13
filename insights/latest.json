@@ -1,9 +1,9 @@
 {
-  "pulled_at": "2026-12-06T21:57:07.232455+00:00",
+  "pulled_at": "2026-12-13T19:40:33.477667+00:00",
   "account": {
     "id": "17841464546567485",
     "followers_count": 141,
-    "media_count": 68,
+    "media_count": 77,
     "username": "physioforegolf.pfg"
   },
   "posts": [
@@ -378,16 +378,16 @@
       "publish_at": "2026-11-27T16:00:00-05:00",
       "ig_id": "18129933914312009",
       "metrics": {
-        "views": 439,
-        "reach": 383,
+        "views": 440,
+        "reach": 384,
         "likes": 2,
         "comments": 0,
         "shares": 2,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 4767,
-        "ig_reels_video_view_total_time": 1816415,
-        "reels_skip_rate": 65.1,
+        "ig_reels_avg_watch_time": 4761,
+        "ig_reels_video_view_total_time": 1818928,
+        "reels_skip_rate": 65.2,
         "avg_watch_seconds": 4.8
       },
       "unavailable": [
@@ -402,16 +402,16 @@
       "publish_at": "2026-11-28T11:00:00-05:00",
       "ig_id": "18130872887476874",
       "metrics": {
-        "views": 358,
+        "views": 359,
         "reach": 320,
-        "likes": 3,
+        "likes": 4,
         "comments": 0,
         "shares": 1,
         "saved": 0,
-        "total_interactions": 5,
-        "ig_reels_avg_watch_time": 3527,
-        "ig_reels_video_view_total_time": 1178290,
-        "reels_skip_rate": 65.6,
+        "total_interactions": 6,
+        "ig_reels_avg_watch_time": 3535,
+        "ig_reels_video_view_total_time": 1188062,
+        "reels_skip_rate": 65.4,
         "avg_watch_seconds": 3.5
       },
       "unavailable": [
@@ -445,16 +445,16 @@
       "publish_at": "2026-11-30T18:00:00-05:00",
       "ig_id": "17980261148935677",
       "metrics": {
-        "views": 439,
-        "reach": 368,
-        "likes": 3,
+        "views": 443,
+        "reach": 371,
+        "likes": 4,
         "comments": 0,
         "shares": 2,
         "saved": 0,
-        "total_interactions": 5,
-        "ig_reels_avg_watch_time": 3906,
-        "ig_reels_video_view_total_time": 1468818,
-        "reels_skip_rate": 70.2,
+        "total_interactions": 6,
+        "ig_reels_avg_watch_time": 3921,
+        "ig_reels_video_view_total_time": 1482393,
+        "reels_skip_rate": 70.1,
         "avg_watch_seconds": 3.9
       },
       "unavailable": [
@@ -469,17 +469,17 @@
       "publish_at": "2026-12-01T07:00:00-05:00",
       "ig_id": "17966856678215974",
       "metrics": {
-        "views": 161,
-        "reach": 132,
+        "views": 163,
+        "reach": 134,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 1,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 3912,
-        "ig_reels_video_view_total_time": 528125,
-        "reels_skip_rate": 70.9,
-        "avg_watch_seconds": 3.9
+        "ig_reels_avg_watch_time": 3965,
+        "ig_reels_video_view_total_time": 543311,
+        "reels_skip_rate": 70.6,
+        "avg_watch_seconds": 4.0
       },
       "unavailable": [
         "follows",
@@ -493,13 +493,13 @@
       "publish_at": "2026-12-02T12:00:00-05:00",
       "ig_id": "18189532612424711",
       "metrics": {
-        "views": 226,
-        "reach": 173,
-        "likes": 2,
+        "views": 228,
+        "reach": 174,
+        "likes": 3,
         "comments": 0,
         "shares": 1,
         "saved": 1,
-        "total_interactions": 4,
+        "total_interactions": 5,
         "follows": 0,
         "profile_visits": 0
       },
@@ -512,17 +512,17 @@
       "publish_at": "2026-12-03T09:00:00-05:00",
       "ig_id": "18132223105865872",
       "metrics": {
-        "views": 482,
-        "reach": 396,
-        "likes": 2,
+        "views": 488,
+        "reach": 400,
+        "likes": 3,
         "comments": 0,
         "shares": 1,
         "saved": 0,
-        "total_interactions": 3,
-        "ig_reels_avg_watch_time": 4291,
-        "ig_reels_video_view_total_time": 1725069,
-        "reels_skip_rate": 59.7,
-        "avg_watch_seconds": 4.3
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 4353,
+        "ig_reels_video_view_total_time": 1771692,
+        "reels_skip_rate": 59.6,
+        "avg_watch_seconds": 4.4
       },
       "unavailable": [
         "follows",
@@ -536,13 +536,13 @@
       "publish_at": "2026-12-04T16:00:00-05:00",
       "ig_id": "18112530014576701",
       "metrics": {
-        "views": 56,
-        "reach": 19,
-        "likes": 0,
+        "views": 61,
+        "reach": 24,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 0,
+        "total_interactions": 1,
         "follows": 0,
         "profile_visits": 1
       },
@@ -555,16 +555,16 @@
       "publish_at": "2026-12-05T11:00:00-05:00",
       "ig_id": "18164238145512850",
       "metrics": {
-        "views": 326,
-        "reach": 280,
+        "views": 331,
+        "reach": 284,
         "likes": 1,
         "comments": 0,
         "shares": 1,
         "saved": 1,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 2853,
-        "ig_reels_video_view_total_time": 824547,
-        "reels_skip_rate": 76.9,
+        "ig_reels_avg_watch_time": 2855,
+        "ig_reels_video_view_total_time": 833935,
+        "reels_skip_rate": 77.2,
         "avg_watch_seconds": 2.9
       },
       "unavailable": [
@@ -579,8 +579,161 @@
       "publish_at": "2026-12-06T10:00:00-05:00",
       "ig_id": "17925803319461886",
       "metrics": {
+        "views": 47,
+        "reach": 20,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "unavailable": []
+    },
+    {
+      "post": "2026-12-07-1800-hip-flexor-test",
+      "type": "reel",
+      "music": "Calm-2",
+      "publish_at": "2026-12-07T18:00:00-05:00",
+      "ig_id": "18100452668449806",
+      "metrics": {
+        "views": 148,
+        "reach": 126,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 2706,
+        "ig_reels_video_view_total_time": 346450,
+        "reels_skip_rate": 78.1,
+        "avg_watch_seconds": 2.7
+      },
+      "unavailable": [
+        "follows",
+        "profile_visits"
+      ]
+    },
+    {
+      "post": "2026-12-08-0700-hip-flexor-fixes",
+      "type": "reel",
+      "music": "Calm-1",
+      "publish_at": "2026-12-08T07:00:00-05:00",
+      "ig_id": "18141837289641898",
+      "metrics": {
+        "views": 133,
+        "reach": 111,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 6,
+        "ig_reels_avg_watch_time": 3836,
+        "ig_reels_video_view_total_time": 425824,
+        "reels_skip_rate": 72.1,
+        "avg_watch_seconds": 3.8
+      },
+      "unavailable": [
+        "follows",
+        "profile_visits"
+      ]
+    },
+    {
+      "post": "2026-12-09-1200-tip-speed-reps",
+      "type": "image",
+      "music": null,
+      "publish_at": "2026-12-09T12:00:00-05:00",
+      "ig_id": "18656182498012874",
+      "metrics": {
+        "views": 27,
+        "reach": 17,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "unavailable": []
+    },
+    {
+      "post": "2026-12-10-0900-180-jump",
+      "type": "reel",
+      "music": "Power-1",
+      "publish_at": "2026-12-10T09:00:00-05:00",
+      "ig_id": "18515745448101158",
+      "metrics": {
+        "views": 149,
+        "reach": 130,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 3729,
+        "ig_reels_video_view_total_time": 492236,
+        "reels_skip_rate": 64.1,
+        "avg_watch_seconds": 3.7
+      },
+      "unavailable": [
+        "follows",
+        "profile_visits"
+      ]
+    },
+    {
+      "post": "2026-12-11-1600-speed-age-myth",
+      "type": "carousel",
+      "music": null,
+      "publish_at": "2026-12-11T16:00:00-05:00",
+      "ig_id": "18091488668319047",
+      "metrics": {
         "views": 29,
-        "reach": 13,
+        "reach": 14,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "unavailable": []
+    },
+    {
+      "post": "2026-12-12-1100-banded-backswing",
+      "type": "reel",
+      "music": "Rotation-2",
+      "publish_at": "2026-12-12T11:00:00-05:00",
+      "ig_id": "18082308206741626",
+      "metrics": {
+        "views": 310,
+        "reach": 273,
+        "likes": 4,
+        "comments": 0,
+        "shares": 1,
+        "saved": 0,
+        "total_interactions": 6,
+        "ig_reels_avg_watch_time": 2279,
+        "ig_reels_video_view_total_time": 649774,
+        "reels_skip_rate": 79.7,
+        "avg_watch_seconds": 2.3
+      },
+      "unavailable": [
+        "follows",
+        "profile_visits"
+      ]
+    },
+    {
+      "post": "2026-12-13-1000-sim-warmup",
+      "type": "carousel",
+      "music": null,
+      "publish_at": "2026-12-13T10:00:00-05:00",
+      "ig_id": "18049603862835466",
+      "metrics": {
+        "views": 25,
+        "reach": 8,
         "likes": 1,
         "comments": 0,
         "shares": 0,
