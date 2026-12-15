@@ -24,6 +24,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest main when the job starts, not the SHA that triggered it: a run that waited
+                      # behind another publisher must see the queue that run already emptied (no double posts)
 
       - uses: actions/setup-python@v5
         with:
