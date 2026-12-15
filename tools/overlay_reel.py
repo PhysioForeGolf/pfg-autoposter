@@ -40,8 +40,9 @@ html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;colo
 .xb{font-family:XB;text-transform:uppercase;line-height:1.0}
 .cb{font-family:CB;text-transform:uppercase}
 .sb{font-family:SB}
-.hl{background:var(--acc);color:#000;padding:2px 18px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.wb{background:#fff;color:#000;padding:2px 18px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+/* own box with a gap above/below: an inline background is taller than tight 1.0 leading and ran into the next line (Jim, Dec 2026) */
+.hl{display:inline-block;background:var(--acc);color:#000;line-height:.92;padding:.08em .14em .04em;margin-top:.1em}
+.wb{display:inline-block;background:#fff;color:#000;line-height:.92;padding:.08em .14em .04em;margin-top:.1em}
 .shadow{text-shadow:0 4px 24px rgba(0,0,0,.65),0 2px 4px rgba(0,0,0,.6)}
 .brand{left:0;right:0;bottom:120px;text-align:center;font-family:CB;font-size:32px;letter-spacing:6px;color:rgba(255,255,255,.8)}
 .end{inset:0;background:#000}

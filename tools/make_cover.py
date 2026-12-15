@@ -43,7 +43,7 @@ def html(title, hl, img, style, acc, kicker):
     body{{width:1080px;height:1920px;background:#111311;color:#fff;position:relative;overflow:hidden}}
     .img{{position:absolute;left:0;top:0;width:1080px;object-fit:cover}}
     h1{{font-family:XB;text-transform:uppercase;line-height:1.02;position:absolute;left:70px;right:70px}}
-    .hl{{background:{acc};color:#000;padding:0 18px;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
+    .hl{{display:inline-block;background:{acc};color:#000;line-height:.92;padding:.08em .14em .04em;margin-top:.1em}}
     .k{{font-family:CB;font-size:46px;letter-spacing:10px;color:{acc};position:absolute;left:74px}}
     .brand{{font-family:CB;font-size:36px;letter-spacing:5px;color:rgba(255,255,255,.7);position:absolute;left:74px;top:1600px}}
     """

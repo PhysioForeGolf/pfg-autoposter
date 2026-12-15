@@ -29,7 +29,7 @@ body{{width:1080px;height:1350px;background:#111311;color:#fff;position:relative
 .fade{{position:absolute;left:0;right:0}}
 .k{{font-family:CB;font-size:34px;letter-spacing:8px;color:{ACC};text-transform:uppercase}}
 h1{{font-family:XB;text-transform:uppercase;line-height:1.0}}
-.hl{{background:{ACC};color:#000;padding:0 14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
+.hl{{display:inline-block;background:{ACC};color:#000;line-height:.92;padding:.08em .14em .04em;margin-top:.1em}}
 p{{font-family:SB;font-size:34px;line-height:1.4;color:rgba(255,255,255,.88)}}
 b{{color:#fff}}
 .src{{font-family:SB;font-size:24px;color:rgba(255,255,255,.5)}}
