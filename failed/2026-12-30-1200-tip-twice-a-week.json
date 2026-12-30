@@ -14,5 +14,15 @@
   "platforms": [
     "instagram",
     "facebook"
-  ]
+  ],
+  "results": {
+    "instagram": {
+      "error": "17841464546567485/media_publish: Media ID is not available (code 9007)",
+      "at": "2026-12-30T17:02:24.595751+00:00"
+    },
+    "facebook": {
+      "id": "122216605898753607",
+      "at": "2026-12-30T17:02:28.551041+00:00"
+    }
+  }
 }
